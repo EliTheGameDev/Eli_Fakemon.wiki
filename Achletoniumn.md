@@ -11,7 +11,7 @@
 ## Abilities:
 #### 1. Torrent
 #### 2. None
-#### 3. [Terralate](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Abilities)
+#### 3. [Terralate](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Abilities#Terralate)
 ## Stats:
 #### HP - 90
 #### ATK - 110
