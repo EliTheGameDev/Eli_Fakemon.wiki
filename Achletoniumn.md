@@ -6,7 +6,7 @@
 #### Water Swordsman Pokemon
 #### Amorphous / Human-like
 #### 50% M / 50% F
-#### Evolves from Achly at Lv. 36
+#### Evolves from [Achly](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Achly) at Lv. 36
 #### Mega Evolves to Mega Achletoniumn X, Y, Z, or XYZ
 ## Abilities:
 #### 1. Torrent
