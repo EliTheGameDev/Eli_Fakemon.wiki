@@ -7,7 +7,7 @@
 #### Amorphous / Water 1
 #### 50% M / 50% F
 #### Does not evolve from a Pokemon
-#### Evolves into Achly at Lv. 16
+#### Evolves into [Achly](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Achly) at Lv. 16
 ## Abilities:
 #### 1. Torrent
 #### 2. None
