@@ -7,7 +7,7 @@
 #### Amorphous / Water 1
 #### 50% M / 50% F
 #### Evolves from [Achle](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Achle) at Lv. 16
-#### Evolves into Achletoniumn at Lv. 36
+#### Evolves into [Achletoniumn](https://github.com/EliTheGameDev/Eli_Fakemon/wiki/Achletoniumn) at Lv. 36
 ## Abilities:
 #### 1. Torrent
 #### 2. None
